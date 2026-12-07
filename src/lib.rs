@@ -61,7 +61,9 @@ impl CommandCodeSession {
     }
 
     pub fn set_timeout(&mut self, timeout_ms: u64) -> Result<(), CommandError> {
-        if timeout_ms == 0 { return Err(CommandError::InvalidTimeout); }
+        if timeout_ms == 0 {
+            return Err(CommandError::InvalidTimeout);
+        }
         self.timeout_ms = timeout_ms;
         Ok(())
     }
@@ -70,9 +72,15 @@ impl CommandCodeSession {
         self.environment.insert(key.into(), value.into());
     }
 
-    pub fn record(&mut self, id: impl Into<String>, execution: CommandExecution) -> Result<(), CommandError> {
+    pub fn record(
+        &mut self,
+        id: impl Into<String>,
+        execution: CommandExecution,
+    ) -> Result<(), CommandError> {
         let id = id.into();
-        if execution.command.trim().is_empty() { return Err(CommandError::EmptyCommand); }
+        if execution.command.trim().is_empty() {
+            return Err(CommandError::EmptyCommand);
+        }
         if self.history.contains_key(&id) {
             return Err(CommandError::DuplicateExecution(id.clone()));
         }
@@ -81,12 +89,20 @@ impl CommandCodeSession {
     }
 
     pub fn last_succeeded(&self) -> bool {
-        self.history.values().last().map(|c| c.exit_code == 0).unwrap_or(true)
+        self.history
+            .values()
+            .last()
+            .map(|c| c.exit_code == 0)
+            .unwrap_or(true)
     }
 
-    pub fn execution_count(&self) -> usize { self.history.len() }
+    pub fn execution_count(&self) -> usize {
+        self.history.len()
+    }
 
-    pub fn history(&self) -> Vec<&CommandExecution> { self.history.values().collect() }
+    pub fn history(&self) -> Vec<&CommandExecution> {
+        self.history.values().collect()
+    }
 }
 
 #[cfg(test)]
