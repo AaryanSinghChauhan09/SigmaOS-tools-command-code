@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 //! SigmaOS-tools-command-code: command execution model.
 //!
 //! Real implementation: command execution, history, environment, timeouts, validation, error handling.
