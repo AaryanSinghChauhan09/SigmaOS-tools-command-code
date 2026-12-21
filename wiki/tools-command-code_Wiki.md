@@ -4,7 +4,7 @@
 
 ## Component contract
 
-- **Provides:** command-code-agent, terminal-repl-auditor
+- **Provides:** `command-code-agent`, `terminal-repl-auditor`
 - **Maturity:** Production
 - **Language:** rust
 
