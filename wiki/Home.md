@@ -1,10 +1,10 @@
 # SigmaOS-tools-command-code
 
-No GitHub description is set; component scope remains unclassified
+> Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Overview
 
-`SigmaOS-tools-command-code` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-command-code` — > Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

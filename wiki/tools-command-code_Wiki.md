@@ -1,6 +1,6 @@
 # SigmaOS-tools-command-code Component Wiki
 
-No GitHub description is set; component scope remains unclassified
+> Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
 
 ## Component contract
 
