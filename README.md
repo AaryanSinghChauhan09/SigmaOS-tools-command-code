@@ -6,6 +6,10 @@
 - **Tests:** none detected
 - **Provides:** `command-code-agent`, `terminal-repl-auditor`
 
+## Status
+
+**consolidated**
+
 ## Next milestone
 
 Ecosystem integration
