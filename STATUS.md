@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** > Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem.
+- **Description:** Autonomous terminal command-code assistant — interactive REPL runner and session auditing
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-command-code` · Version `0.1.0` · Kind `text_editor` · Category `Text Editors`
 - **Declared Maturity:** `Production` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

@@ -1,6 +1,6 @@
 # SigmaOS-tools-command-code
 
-- **Description:** > Command Code — CLI Builder — Developer / end-user application integration for SigmaOS. Part of the SigmaOS ecosystem
+- **Description:** Autonomous terminal command-code assistant — interactive REPL runner and session auditing
 - **Language:** rust · **Maturity:** Production
 - **Implementation:** Rust crate — 1 source file(s), ~168 non-empty LOC
 - **Tests:** none detected
