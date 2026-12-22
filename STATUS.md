@@ -18,7 +18,7 @@
 
 ## 2. Connection Status (SigmaOS Fleet Interconnectivity)
 
-- **Provides:** `command-code-agent`, `terminal-repl-auditor`
+- **Provides:** command-code-agent, terminal-repl-auditor
 - **Consolidation / Suite Status:** Consolidated into suite `developer_tools` (`SigmaOS-dev-tools`)
 - **Fleet Control Plane (`SigmaOS`):** `tools-sigmaos.sh` Present · `AGENTS.md` Present · `COMPONENTS.toml` Registered
 - **GitHub Wiki Staging (`wiki/`):** Present (WARNING: contains unreplaced `$comp` placeholder)
