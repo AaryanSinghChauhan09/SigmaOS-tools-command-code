@@ -4,6 +4,7 @@ tier = 3
 stability = "stable"
 language = "rust"
 description = "Autonomous terminal command-code assistant — interactive REPL runner and session auditing"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
